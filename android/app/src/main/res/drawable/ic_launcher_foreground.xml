@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Falling chevron + streak: "freefall". -->
+    <path
+        android:fillColor="#5B8CFF"
+        android:pathData="M54,70 L34,44 L42,44 L54,60 L66,44 L74,44 Z" />
+    <path
+        android:fillColor="#9DB8FF"
+        android:pathData="M54,54 L38,32 L45,32 L54,45 L63,32 L70,32 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,22 L56,22 L56,30 L52,30 Z" />
+</vector>

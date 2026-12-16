@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Freefall</string>
+    <string name="accessibility_description">Lets Freefall read what is on your screen and tap, swipe and type for you, only while you have started a task. Press volume-down twice or use the Stop button to halt it instantly.</string>
+    <string name="channel_agent">Agent activity</string>
+</resources>
